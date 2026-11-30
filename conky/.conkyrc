@@ -4,8 +4,8 @@ conky.config = {
     no_buffers = true,
 
     alignment = 'top_left',
-    gap_x = 10,
-    gap_y = 40,
+    gap_x = 3,
+    gap_y = 54,
 
     own_window = true,
     own_window_class = 'Conky',
