@@ -33,7 +33,7 @@ conky.config = {
 conky.text = [[
 ${color1}Uptime:$color $uptime
 
-${font DejaVu Sans:style=Bold:size=10}SYSTEM ${hr 2}$font
+${font DejaVu Sans:style=Bold:size=10}SYSTEM ${hr 2}${font}
 
 ${color1}CPU 0:$color ${cpu cpu1}%
 ${color1}${cpubar cpu0 4}
@@ -47,11 +47,11 @@ ${color1}temp1:$color ${hwmon 0 temp 1}°C
 ${color1}Core 0:$color ${hwmon 1 temp 2}°C
 ${color1}Core 1:$color ${hwmon 1 temp 3}°C
 
-${font DejaVu Sans:style=Bold:size=10}DISK ${hr 2}$font
+${font DejaVu Sans:style=Bold:size=10}DISK ${hr 2}${font}
 
 ${color1}Read:$color ${diskio_read /dev/sda} ${alignr}${color1}Write:$color ${diskio_write /dev/sda}
 
-${font DejaVu Sans:style=Bold:size=10}MEMORY ${hr 2}$font
+${font DejaVu Sans:style=Bold:size=10}MEMORY ${hr 2}${font}
 
 ${color1}RAM:$color ${memperc}%
 ${color1}${membar 4}
@@ -64,7 +64,7 @@ ${color1}${swapbar 4}
 ${color1}Used:$color ${swap} ${alignr} ${color1}Total:$color ${swapmax}
 ${color1}Free:$color ${swapfree}
 
-${font DejaVu Sans:style=Bold:size=10}NETWORK ${hr 2}$font
+${font DejaVu Sans:style=Bold:size=10}NETWORK ${hr 2}${font}
 
 ${color1}Up:$color ${upspeedf wlx00c0a8e1f377} KiB/s ${alignr}${color1}Down:$color ${downspeedf wlx00c0a8e1f377} KiB/s
 ${color1}Sent:$color ${totalup wlx00c0a8e1f377} ${alignr}${color1}Received:$color ${totaldown wlx00c0a8e1f377}
