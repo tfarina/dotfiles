@@ -31,7 +31,7 @@ conky.config = {
 }
 
 conky.text = [[
-${color1}Uptime:${color} $uptime
+${color1}Uptime:${color} ${uptime}
 
 ${font DejaVu Sans:style=Bold:size=10}SYSTEM ${hr 2}${font}
 
