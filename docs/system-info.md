@@ -51,7 +51,7 @@
 - **Wireless**: Realtek RTL8187 Wireless Adapter
 
 ## Audio
-- **Model**: Intel NM10/ICH7 Family High Definition Audio Controller
+- **Model**: Intel NM10/ICH7 Family High Definition Audio Controller (driver: snd_hda_intel)
 
 ## Printer
 - **Model**: HP DeskJet 2721e All-in-One (series 26K68-00007)
