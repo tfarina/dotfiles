@@ -1,0 +1,6 @@
+[Desktop Entry]
+Type=Application
+Name=Conky
+Comment=System monitor
+Exec=conky
+Terminal=false

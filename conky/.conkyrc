@@ -3,13 +3,14 @@ conky.config = {
     double_buffer = true, -- Reduces flicker; may not work on all setups.
     no_buffers = true,
 
-    alignment = 'top_left',
-    gap_x = 3,
-    gap_y = 54,
+    alignment = 'top_right',
+    gap_x = 6,
+    gap_y = 60,
 
     own_window = true,
     own_window_class = 'Conky',
     own_window_type = 'desktop',
+    own_window_hints = 'undecorated,below,sticky,skip_taskbar,skip_pager',
 
     border_width = 1,
 
