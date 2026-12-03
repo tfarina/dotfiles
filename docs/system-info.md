@@ -48,7 +48,7 @@
 
 ## Network
 - **Wired**: Marvell 88E8038 PCI-E Fast Ethernet
-- **Wireless**: Realtek RTL8187 Wireless Adapter
+- **Wireless**: Realtek RTL8187 Wireless Adapter (driver: rtl8187)
 
 ## Audio
 - **Model**: Intel NM10/ICH7 Family High Definition Audio Controller (driver: snd_hda_intel)
