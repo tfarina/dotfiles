@@ -66,7 +66,7 @@
 ### System Utilities
 
 - Clipboard Manager: [clipit](https://github.com/CristianHenzel/ClipIt)
-- System Monitor: [gkrellm](https://billwittel.com/gkrellm/)
+- System Monitor: [conky](https://conky.cc/)
 - Task Manager: [lxtask](https://github.com/lxde/lxtask)
 - Screen Locker & Screensaver: [xscreensaver](https://www.jwz.org/xscreensaver/)
 
