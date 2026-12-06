@@ -27,7 +27,7 @@
 
 - Window Manager Theme: **Clearlooks-Phenix-Modified**
 - GTK Themes: **Clearlooks-Phenix-Modified (GTK2)**, Ambiance (GTK3)
-- Icon Theme: **gnome**
+- Icon Theme: **Mist**
 - Cursor Theme: **Bluecurve**
 
 ## Terminal Environment

@@ -5,6 +5,7 @@ set -euo pipefail
 TARGETS=(
     /usr/share/themes/Clearlooks-Phenix-Modified
     /usr/share/icons/gnome
+    /usr/share/icons/Mist
     /usr/share/icons/elementary-xfce
     /usr/share/icons/Bluecurve
     /usr/share/icons/Bluecurve-inverse

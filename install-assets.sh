@@ -9,6 +9,7 @@ sudo cp -r "$DOTFILES/themes/Clearlooks-Phenix-Modified" /usr/share/themes/
 
 echo "Installing system-wide icons and cursors..."
 sudo cp -r "$DOTFILES/icons/gnome" /usr/share/icons/
+sudo cp -r "$DOTFILES/icons/Mist" /usr/share/icons/
 sudo cp -r "$DOTFILES/icons/Bluecurve" /usr/share/icons/
 
 echo "Installing system background..."
