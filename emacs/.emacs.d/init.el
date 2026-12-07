@@ -70,14 +70,15 @@
 (when (display-graphic-p)
   (blink-cursor-mode 0))
 
-;; Put autosave files (ie #foo#) and backup files (ie foo~) in ~/.emacs.d/.
-(custom-set-variables
-  '(auto-save-file-name-transforms '((".*" "~/.emacs.d/autosaves/\\1" t)))
-  '(backup-directory-alist '((".*" . "~/.emacs.d/backups/")))
-  )
+;; Keep autosave and backup files under the Emacs configuration directory.
+(let ((autosave-dir (expand-file-name "autosaves/" user-emacs-directory))
+      (backup-dir (expand-file-name "backups/" user-emacs-directory)))
+  ;; Emacs does not create these directories for you.
+  (make-directory autosave-dir t)
+  (make-directory backup-dir t)
 
-;; Create the autosave dir if necessary, since emacs won't.
-(make-directory "~/.emacs.d/autosaves/" t)
+  (setq auto-save-file-name-transforms `((".*" ,autosave-dir t))
+	backup-directory-alist `((".*" . ,backup-dir))))
 
 ;; Prefer UTF-8 to ISO-8859-1.
 (prefer-coding-system 'utf-8)
