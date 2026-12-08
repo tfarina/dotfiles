@@ -33,7 +33,7 @@
 ## Terminal Environment
 
 - Terminal Emulator: [urxvt](http://software.schmorp.de/pkg/rxvt-unicode.html)
-- Font: [Ubuntu Mono](https://design.ubuntu.com/font)
+- Font: [DejaVu Sans Mono](https://dejavu-fonts.github.io/)
 - Shell: [bash](https://www.gnu.org/software/bash/)
 
 ## Applications
