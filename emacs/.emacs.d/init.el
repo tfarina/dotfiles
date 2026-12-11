@@ -20,12 +20,31 @@
 ;;
 ;; To keep things consistent, set the same font family/size in both.
 
+(defgroup exz nil
+  "Personal settings."
+  :group 'faces)
+
+(defcustom exz:font "Monospace"
+  "Default font family."
+  :type 'string
+  :group 'exz)
+
+(defcustom exz:font-size 10
+  "Default font size in points."
+  :type 'integer
+  :group 'exz)
+
+(defun exz:use-default-font ()
+  "Set the default font for selected and future frames."
+  (set-face-attribute 'default nil
+		      :family exz:font
+		      :height (* 10 exz:font-size))
+  (setq default-frame-alist
+	(cons (cons 'font (format "%s-%d" exz:font exz:font-size))
+	                  (assq-delete-all 'font default-frame-alist))))
+
 (when (display-graphic-p)
-  (let ((my-font "Monospace-10"))   ;; <--- change family/size here
-    ;; Apply font to the default frame (new windows)
-    (add-to-list 'default-frame-alist `(font . ,my-font))
-    ;; Apply font immediately to the current frame
-    (set-face-attribute 'default nil :font my-font)))
+  (exz:use-default-font))
 
 ;; Theme files go here:
 (add-to-list 'custom-theme-load-path "~/.emacs.d/themes")
