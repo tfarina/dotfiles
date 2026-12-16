@@ -8,12 +8,7 @@
 ;; Load personal configurations.
 (require 'init-neotree)
 (require 'init-font)
-
-;; Theme files go here:
-(add-to-list 'custom-theme-load-path "~/.emacs.d/themes")
-
-;; Set color scheme.
-(load-theme 'vs-light t)
+(require 'init-theme)
 
 ;; Disable GUI elements in terminal Emacs.
 (unless (display-graphic-p)
