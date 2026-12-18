@@ -44,7 +44,7 @@ ${color1}${cpubar cpu1 4}
 ${color1}Processes:${color} ${processes}
 ${color1}Users:${color} ${user_number}
 
-${color1}temp1:${color} ${hwmon 0 temp 1}°C
+${color1}ACPI:${color} ${hwmon 0 temp 1}°C
 ${color1}Core 0:${color} ${hwmon 1 temp 2}°C
 ${color1}Core 1:${color} ${hwmon 1 temp 3}°C
 
